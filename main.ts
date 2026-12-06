@@ -10,7 +10,7 @@ import { join } from 'node:path';
 // Tunable constants (bench-tuned; see CHECKPOINT.md).
 const TOTAL_NODES = 36000000;
 const PHASE1_MAX_DEPTH = 12;
-const STOP_AT = 15;
+const STOP_AT = 16;
 
 const FACES = 'URFDLB';
 const SOLVED_FACELETS =
